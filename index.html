@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#06070a" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="robots" content="index, follow" />
+    <meta
+      name="description"
+      content="Portfólio de Kauã Rodrigues, desenvolvedor Full Stack com C#/.NET, Java Spring Boot, React, SQL, Docker, integrações e automações."
+    />
+    <meta
+      name="keywords"
+      content="Desenvolvedor Full Stack, C# .NET, Java Spring Boot, React, SQL, Docker, APIs REST, integrações, automação WhatsApp, desenvolvedor freelancer"
+    />
+    <meta name="author" content="Kauã Rodrigues de Oliveira" />
+
+    <meta property="og:title" content="Kauã Rodrigues | Desenvolvedor Full-Stack Freelancer" />
+    <meta
+      property="og:description"
+      content="Projetos em C#/.NET, Java, React, SQL, APIs REST, sistemas web e automações para WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="/images/project-atlas.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kauã Rodrigues | Desenvolvedor Full-Stack" />
+    <meta
+      name="twitter:description"
+      content="Desenvolvimento com C#/.NET, Java Spring Boot, React, SQL, Docker, APIs REST e automações."
+    />
+    <meta name="twitter:image" content="/images/project-atlas.png" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Kauã Rodrigues | Desenvolvedor Full-Stack Freelancer</title>
+
+    <script>
+      (() => {
+        const savedTheme = localStorage.getItem('portfolio-theme')
+        const systemTheme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+        document.documentElement.dataset.theme =
+          savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : systemTheme
+      })()
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Kauã Rodrigues - Desenvolvimento de Software",
+        "description": "Desenvolvimento de sistemas web, APIs REST, integrações e automações com C#/.NET, Java, React, SQL e Docker.",
+        "email": "mailto:kaua11032008@gmail.com",
+        "telephone": "+55 11 98864-2215",
+        "founder": {
+          "@type": "Person",
+          "name": "Kauã Rodrigues de Oliveira",
+          "jobTitle": "Desenvolvedor Full-Stack",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Barueri",
+            "addressRegion": "SP",
+            "addressCountry": "BR"
+          },
+          "sameAs": [
+            "https://github.com/Kauaro",
+            "https://www.linkedin.com/in/kauaro"
+          ]
+        },
+        "areaServed": "BR",
+        "serviceType": [
+          "Desenvolvimento de Sistemas Web",
+          "Desenvolvimento de APIs REST",
+          "Automação WhatsApp",
+          "Integrações entre Sistemas",
+          "Desenvolvimento de Banco de Dados"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
